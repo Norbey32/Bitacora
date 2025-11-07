@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitácora del Sistema de Ventas e Inventario</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="portada">
+  <h1>Sistema de Ventas y Control de Inventario</h1>
+  <h2>Bitácora del Proceso de Desarrollo</h2>
+  <p><strong>Autor:</strong> Norbey David Gutierrez Carvajal </p>
+  <p><strong>Fecha:</strong> <span id="fecha"></span></p>
+</header>
+
+<main>
+  <!-- Introducción -->
+  <section class="introduccion">
+    <h2>Introducción</h2>
+    <p>
+      Esta bitácora documenta el proceso de desarrollo del sistema de ventas y control de inventario
+      realizado en Python utilizando el framework Django y la base de datos PostgreSQL.
+      Aquí se registran los avances, ideas, obstáculos y buenas prácticas aplicadas según
+      los fundamentos de calidad de software.
+    </p>
+  </section>
+
+  <!-- Bitácora -->
+  <section class="bitacora">
+    <h2>Registro de Avances</h2>
+    <form id="formBitacora">
+      <label for="fechaEntrada">Fecha:</label>
+      <input type="date" id="fechaEntrada" required />
+
+      <label for="actividad">Actividad / Avance:</label>
+      <textarea id="actividad" placeholder="Describe la actividad realizada..." required></textarea>
+
+      <label for="observaciones">Observaciones:</label>
+      <textarea id="observaciones" placeholder="Anota dificultades, ideas o resultados..."></textarea>
+
+      <label for="imagen">Evidencia (imagen):</label>
+      <input type="file" id="imagen" accept="image/*" />
+
+      <button type="submit">Guardar Registro</button>
+    </form>
+
+    <h3>Entradas Guardadas</h3>
+    <div id="listaEntradas"></div>
+  </section>
+
+  <!-- Conclusiones -->
+  <section class="conclusiones">
+    <h2>Conclusiones</h2>
+    <p>
+      A través del desarrollo de este sistema se fortalecieron las competencias en el uso de
+      marcos de trabajo como Django, la implementación de bases de datos relacionales con PostgreSQL
+      y las buenas prácticas de calidad de software.
+      La bitácora permitió registrar de forma ordenada los avances y aprendizajes del proceso.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Bitácora de desarrollo - Proyecto Sistema de Ventas e Inventario</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
